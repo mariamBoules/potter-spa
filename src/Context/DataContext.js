@@ -25,6 +25,8 @@ export default function DataProvider({ children }) {
         setHouses(houseRes.data);
         setBooks(bookRes.data);
         setSpells(spellRes.data);
+
+
       } catch (err) {
         setError(err.message || "Failed to fetch data");
       } finally {
