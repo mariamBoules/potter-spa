@@ -88,3 +88,8 @@ code {
   font-weight: bold;
   color: rgb(142, 133, 133);
 }
+
+.spell-card{
+  width: 100%;
+  background: #96d5d1;
+}

@@ -7,6 +7,7 @@ import NavigationBar from "./Components/NavigationBar";
 import CharactersPage from "./Pages/CharactersPage";
 import HousesPage from "./Pages/HousesPage";
 import BooksPage from "./Pages/BooksPage";
+import SpellsPage from "./Pages/SpellsPage";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
             <Route path="/characters" element={<CharactersPage />} />
             <Route path="/houses" element={<HousesPage />} />
             <Route path="/books" element={<BooksPage />} />
+            <Route path="/spells" element={<SpellsPage />} />
           </Routes>
         </BrowserRouter>
       </DataProvider>
