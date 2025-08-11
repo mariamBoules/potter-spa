@@ -82,3 +82,9 @@ code {
   75% { transform: rotate(5deg); }
   100% { transform: rotate(0deg); }
 }
+
+.date-text{
+  font-size: larger;
+  font-weight: bold;
+  color: rgb(142, 133, 133);
+}

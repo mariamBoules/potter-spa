@@ -6,6 +6,7 @@ import DataProvider from "./Context/DataContext";
 import NavigationBar from "./Components/NavigationBar";
 import CharactersPage from "./Pages/CharactersPage";
 import HousesPage from "./Pages/HousesPage";
+import BooksPage from "./Pages/BooksPage";
 
 function App() {
   return (
@@ -16,7 +17,8 @@ function App() {
           <Routes>
             <Route index element={<LandingPage />} />
             <Route path="/characters" element={<CharactersPage />} />
-            <Route path="/houses" element={<HousesPage/>} />
+            <Route path="/houses" element={<HousesPage />} />
+            <Route path="/books" element={<BooksPage />} />
           </Routes>
         </BrowserRouter>
       </DataProvider>
