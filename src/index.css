@@ -11,3 +11,42 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.navbar-links{
+  font-size: larger;
+}
+
+.name-text{
+  font-size:x-large;
+  color:black;
+  font-weight: bolder;
+  text-shadow: 2px 2px 4px cadetblue;
+}
+
+.house-text{
+  font-size: larger;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.house-text:hover {
+  color: cadetblue;  
+  transform: scale(1.05);
+}
+
+.card {
+  width: 18rem;
+  padding: 20px;
+  border: 4px solid cadetblue;
+  margin: 20px;
+  border-radius: 10%;
+  background-color: #fdf6e3; 
+  box-shadow: 0 4px 10px rgba(95, 158, 160, 0.3); 
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(95, 158, 160, 0.5);
+  cursor: pointer;
+}

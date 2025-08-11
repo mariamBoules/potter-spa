@@ -1,8 +1,23 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import "bootstrap/dist/css/bootstrap.min.css";
+import LandingPage from "./Pages/LandingPage";
+import DataProvider from "./Context/DataContext";
+import NavigationBar from "./Components/NavigationBar";
+import CharactersPage from "./Pages/CharactersPage";
 
 function App() {
   return (
     <div>
-
+      <NavigationBar />
+      <DataProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route index element={<LandingPage />} />
+            <Route path="/characters" element={<CharactersPage />} />
+          </Routes>
+        </BrowserRouter>
+      </DataProvider>
     </div>
   );
 }
