@@ -4,13 +4,13 @@ import { Link } from "react-router-dom";
 
 const BookCard = ({ id, title, cover, releaseDate }) => {
   return (
-    <Card className="card" style={{width:"100%", height:"100%" }}>
+    <Card className="normal-card" style={{ width: "100%", height: "100%" }}>
       <Link to={`/books/${id}`} style={{ textDecoration: "none" }}>
         <div style={{ position: "relative" }}>
           <Card.Img
             variant="top"
             src={cover}
-            style={{ width: "100%", height: "250px", objectFit:cover }}
+            style={{ width: "100%", height: "250px", objectFit: cover }}
           />
         </div>
         <Card.Body>

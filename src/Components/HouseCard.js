@@ -15,7 +15,7 @@ const HouseCard = ({ id, name, founder, animal, colors }) => {
   };
 
   return (
-    <Card className="card" style={{ backgroundColor: currentColor }}>
+    <Card className="normal-card" style={{ backgroundColor: currentColor }}>
       <div className="d-flex justify-content-end wand-img">
         <Card.Img
           src={wand}

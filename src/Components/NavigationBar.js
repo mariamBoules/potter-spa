@@ -1,7 +1,5 @@
-import React from "react";
 import { Container, Navbar, Nav } from "react-bootstrap";
-import logo from "../images/logo.jpeg";
-import { NavLink } from "react-router-dom";
+import logo from "../images/logo.png";
 
 const NavigationBar = () => {
   return (

@@ -8,6 +8,9 @@ import CharactersPage from "./Pages/CharactersPage";
 import HousesPage from "./Pages/HousesPage";
 import BooksPage from "./Pages/BooksPage";
 import SpellsPage from "./Pages/SpellsPage";
+import SingleHousePage from "./Pages/SingleHousePage";
+import SingleCharacterPage from "./Pages/SingleCharacterPage";
+import SingleBookPage from "./Pages/SingleBookPage";
 
 function App() {
   return (
@@ -21,6 +24,9 @@ function App() {
             <Route path="/houses" element={<HousesPage />} />
             <Route path="/books" element={<BooksPage />} />
             <Route path="/spells" element={<SpellsPage />} />
+            <Route path="/houses/:id" element={<SingleHousePage/>}/>
+            <Route path="/characters/:id" element={<SingleCharacterPage/>}/>
+            <Route path="/books/:id" element={<SingleBookPage/>}/>
           </Routes>
         </BrowserRouter>
       </DataProvider>

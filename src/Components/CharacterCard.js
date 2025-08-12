@@ -12,7 +12,7 @@ const CharacterCard = ({ image, nickname, house, id }) => {
     navigate(`/characters/${id}`);
   };
   return (
-    <Card className="card" onClick={handleCardClick}>
+    <Card className="normal-card" onClick={handleCardClick}>
       <div style={{ position: "relative" }}>
         <Card.Img
           variant="top"

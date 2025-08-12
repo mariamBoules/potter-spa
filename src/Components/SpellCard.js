@@ -4,6 +4,7 @@ import { Card } from "react-bootstrap";
 const SpellCard = ({ name, use }) => {
   return (
     <Card
+      className="normal-card"
       style={{
         width: "100%",
         background: "linear-gradient(to right, #b33a3a, #f6d364)",
