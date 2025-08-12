@@ -8,11 +8,13 @@ export default function DataProvider({ children }) {
   const [houses, setHouses] = useState([]);
   const [books, setBooks] = useState([]);
   const [spells, setSpells] = useState([]);
+
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
     const fetchData = async () => {
+      setLoading(true);
       try {
         const [charRes, houseRes, bookRes, spellRes] = await Promise.all([
           axios.get("https://potterapi-fedeperin.vercel.app/en/characters"),
@@ -25,8 +27,6 @@ export default function DataProvider({ children }) {
         setHouses(houseRes.data);
         setBooks(bookRes.data);
         setSpells(spellRes.data);
-
-
       } catch (err) {
         setError(err.message || "Failed to fetch data");
       } finally {
@@ -39,7 +39,14 @@ export default function DataProvider({ children }) {
 
   return (
     <DataContext.Provider
-      value={{ characters, houses, books, spells, loading, error }}
+      value={{
+        characters,
+        houses,
+        books,
+        spells,
+        loading,
+        error,
+      }}
     >
       {children}
     </DataContext.Provider>

@@ -31,7 +31,7 @@ const CharactersPage = () => {
             onChange={onChangeWord}
             value={word}
             type="search"
-            placeholder="Search Characters..."
+            placeholder="Search Nickname ..."
             aria-label="Search"
           />
         </Form>
